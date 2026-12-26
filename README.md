@@ -1,11 +1,9 @@
 <div align="center">
 
-<img src="./assets/hero.svg" width="100%" alt="EPINOR, computer science student">
+<img src="./assets/name.svg" width="100%" alt="EPINOR">
 
-<img src="./assets/meet.svg" width="100%" alt="I study computer science. I love computers and technology. I build, break and learn.">
+<img src="./assets/intro.svg" width="100%" alt="Computer science student. I love computers and technology. I build, break things, and learn from them.">
 
-<img src="./assets/hunt.svg" width="100%" alt="The ribbon eyes catch a bug and move on">
-
-<a href="https://t.me/epinor_code"><img src="./assets/join.svg" width="100%" alt="Join the epinor_code Telegram channel"></a>
+<a href="https://t.me/epinor_code"><img src="./assets/telegram.svg" width="100%" alt="Join epinor_code on Telegram"></a>
 
 </div>
